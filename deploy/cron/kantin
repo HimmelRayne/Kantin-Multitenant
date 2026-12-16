@@ -1,0 +1,4 @@
+# /etc/cron.d/kantin — penjadwal Laravel (rekonsiliasi pembayaran tiap menit, arsip laporan 00.15)
+# dan cadangan database harian 01.30. Ganti /var/www/kantin bila berbeda.
+* * * * * www-data cd /var/www/kantin/backend && php artisan schedule:run >> /dev/null 2>&1
+30 1 * * * root /var/www/kantin/deploy/backup-db.sh >> /var/log/kantin-backup.log 2>&1

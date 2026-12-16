@@ -1,0 +1,21 @@
+# Dependensi & hasil build
+node_modules/
+dist/
+release/
+
+# Kerangka Laravel sementara dari skrip setup
+.laravel-skeleton/
+
+# Environment lokal (berisi kredensial)
+.env
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+vendor/
+
+vendor/

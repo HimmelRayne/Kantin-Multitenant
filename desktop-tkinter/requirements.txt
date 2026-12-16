@@ -1,0 +1,6 @@
+# Aplikasi desktop admin (Python 3.10+; Tkinter sudah termasuk di installer Python resmi Windows)
+requests>=2.31
+websocket-client>=1.7   # real-time (Laravel Reverb / protokol Pusher)
+keyring>=24             # simpan token login di Windows Credential Manager
+qrcode>=7.4             # QR meja & QR katalog
+pypng>=0.20220715       # penulis PNG murni-Python untuk qrcode (tanpa Pillow)
