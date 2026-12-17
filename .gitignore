@@ -1,6 +1,5 @@
 # Dependensi & hasil build
 node_modules/
-dist/
 release/
 
 # Kerangka Laravel sementara dari skrip setup
