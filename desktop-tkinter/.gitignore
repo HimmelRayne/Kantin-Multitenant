@@ -1,9 +1,0 @@
-.venv/
-.venv-build/
-__pycache__/
-*.pyc
-config.ini
-.pytest_cache/
-.ruff_cache/
-build/
-dist/
